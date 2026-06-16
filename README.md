@@ -20,6 +20,10 @@ Run the public demo:
 .venv/bin/streamlit run apps/streamlit/app.py
 ```
 
+For hosted deployments such as Streamlit Community Cloud, the app uses
+`runtime.txt` and `requirements.txt` to install only the lightweight runtime
+dependencies needed by the demo.
+
 The Streamlit app includes two views:
 
 - `Scoring de alertas`: explores the saved model predictions and lets you adjust
