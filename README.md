@@ -5,6 +5,13 @@ co-occurrence analysis. The public version uses only reproducible synthetic data
 and does not include real customer data, real customer names, or results derived
 from real customer systems.
 
+## Live Demo
+
+Try the public Streamlit demo here:
+
+[Open the demo](https://alert-prediction-poc-wvp7lxj9zrctuehorrmtdr.streamlit.app/)
+
+
 ## Installation
 
 ```bash
