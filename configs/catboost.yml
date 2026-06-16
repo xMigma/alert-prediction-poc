@@ -1,0 +1,57 @@
+experiment_name: catboost
+output_root: outputs
+run_name: null
+threshold: 0.9
+data:
+  input_path: data/clients/Cliente_A/processed/latest.txt
+  split_ratio: 0.8
+  max_rows: null
+  train_filter: current_ok_only
+  evaluation_filter: current_ok_only
+model:
+  name: catboost
+  params:
+    iterations: 300
+    learning_rate: 0.06
+    depth: 6
+    l2_leaf_reg: 10.0
+    loss_function: Logloss
+    eval_metric: F1
+    auto_class_weights: Balanced
+    random_seed: 42
+    verbose: false
+search:
+  enabled: false
+  metric: recall_at_min_precision
+  cv_splits: 2
+  min_precision: 0.75
+  threshold_grid:
+  - 0.01
+  - 0.03
+  - 0.05
+  - 0.1
+  - 0.2
+  - 0.35
+  - 0.5
+  - 0.65
+  - 0.8
+  - 0.9
+  - 0.95
+  param_grid:
+    iterations:
+    - 300
+    - 600
+    learning_rate:
+    - 0.03
+    - 0.06
+    depth:
+    - 4
+    - 6
+    l2_leaf_reg:
+    - 3.0
+    - 10.0
+tracking:
+  enabled: true
+  tracking_uri: sqlite:///outputs/tfg/mlflow.db
+  experiment_name: alertas_tfg
+  log_model: true

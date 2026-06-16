@@ -1,0 +1,72 @@
+{
+  "best_cv_metric": null,
+  "best_params": {},
+  "best_threshold": null,
+  "client": "Cliente_A",
+  "configured_threshold": 0.35,
+  "confusion_matrix_csv_path": "outputs/runs/Cliente_A-lightgbm-20260612T101344Z/confusion_matrix.csv",
+  "confusion_matrix_json_path": "outputs/runs/Cliente_A-lightgbm-20260612T101344Z/confusion_matrix.json",
+  "confusion_matrix_png_path": "outputs/runs/Cliente_A-lightgbm-20260612T101344Z/confusion_matrix.png",
+  "dataset_path": "data/clients/Cliente_A/processed/latest.txt",
+  "evaluation_filter": "current_ok_only",
+  "experiment_name": "lightgbm",
+  "feature_count": 27,
+  "grid_search_results_path": null,
+  "max_rows": null,
+  "metrics": {
+    "average_precision": 0.11080528329588607,
+    "confusion_matrix": [
+      [
+        3527,
+        895
+      ],
+      [
+        187,
+        137
+      ]
+    ],
+    "evaluation_filter": "current_ok_only",
+    "f1": 0.20206489675516223,
+    "labels": [
+      0,
+      1
+    ],
+    "positive_rate_pred": 0.21744627054361568,
+    "positive_rate_real": 0.06826801517067003,
+    "precision": 0.13275193798449614,
+    "recall": 0.4228395061728395,
+    "roc_auc": 0.6721209468929205,
+    "rows_eval": 4746,
+    "threshold": 0.35
+  },
+  "metrics_by_client_csv_path": null,
+  "metrics_by_client_json_path": null,
+  "min_precision": null,
+  "model_name": "lightgbm",
+  "model_params": {
+    "class_weight": null,
+    "colsample_bytree": 0.9,
+    "learning_rate": 0.02,
+    "min_child_samples": 200,
+    "n_estimators": 600,
+    "n_jobs": -1,
+    "num_leaves": 127,
+    "random_state": 42,
+    "reg_lambda": 0.0,
+    "subsample": 0.9,
+    "subsample_freq": 1,
+    "verbosity": -1
+  },
+  "params_hash": "14e6193f",
+  "params_summary": "class_weight=None, colsample_bytree=0.9, learning_rate=0.02, min_child_samples=200, n_estimators=600, n_jobs=-1, num_leaves=127, random_state=42, reg_lambda=...",
+  "rows_test": 4824,
+  "rows_total": 24120,
+  "rows_train": 19296,
+  "rows_train_model": 18920,
+  "run_name": "Cliente_A-lightgbm-20260612T101344Z",
+  "search_enabled": false,
+  "selection_metric": null,
+  "split_ratio": 0.8,
+  "threshold": 0.35,
+  "train_filter": "current_ok_only"
+}

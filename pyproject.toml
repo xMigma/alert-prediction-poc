@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alertas-tfg"
+version = "0.1.0"
+description = "PoC de machine learning para anticipar alertas de monitorizacion desde CSV historicos"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26,<2.0",
+  "pandas>=2.2,<2.3",
+  "pyarrow",
+  "matplotlib",
+  "scikit-learn>=1.5.1,<1.6",
+  "scipy>=1.11,<1.12",
+  "pyyaml",
+  "joblib",
+  "mlflow>=2.17,<4.0",
+  "shap",
+  "lightgbm",
+  "catboost",
+  "xgboost",
+  "streamlit",
+  "plotly",
+  "networkx",
+  "pytest",
+]
+
+[tool.setuptools]
+packages = ["alertas_tfg", "alertas_tfg.preprocessing", "alertas_tfg.cooccurrence", "alertas_tfg.explainability", "apps", "apps.streamlit"]
